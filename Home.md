@@ -24,4 +24,4 @@
     - Add `.githooks/pre-commit`.
     - Add `application.conf`.
     - Add `logback.xml`.
-4. Add LICENSE.md
+4. Add `LICENSE.md`.
