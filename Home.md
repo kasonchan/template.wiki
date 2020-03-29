@@ -1,5 +1,22 @@
 # Microservice Template
 
+## Design
+
+```
++-----+   Failed  +--------+ Successfully +-----+
+|FATAL|<-Activate-|STARTING|---Activate-->|READY|
++-----+           +--------+              +-----+
+```
+
+### Command
+- `Activate`
+- `Status`
+
+### Status
+- `STARTING`
+- `READY`
+- `FATAL`
+
 ## Work Done
 1. Create sbt project and add `README.md`.
 2. Add sbt plugins - scalafmt, scalastyle and scoverage.
