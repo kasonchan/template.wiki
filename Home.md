@@ -25,3 +25,4 @@
     - Add `application.conf`.
     - Add `logback.xml`.
 4. Add `LICENSE.md`.
+5. Add `.travis.yml`.
