@@ -26,3 +26,4 @@
     - Add `logback.xml`.
 4. Add `LICENSE.md`.
 5. Add `.travis.yml`.
+6. Add [sbt-native-packager](https://github.com/sbt/sbt-native-packager) to package [rpm](https://sbt-native-packager.readthedocs.io/en/stable/formats/rpm.html).
